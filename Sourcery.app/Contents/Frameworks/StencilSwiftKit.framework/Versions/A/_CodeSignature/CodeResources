@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		QO0wVk57qhk5AjETEhRagw41RP4=
+		tPO0eh2BN7rgYmw/uO8Dp6gH36g=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -15,11 +15,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			7Gzu9zOq0RTOUGDEh1UZI8lUUUY=
+			tldBxNuRXqoVHvmdEFRgT4mMiBw=
 			</data>
 			<key>hash2</key>
 			<data>
-			sG/HqGmQrGsxe2UYQjhq644JOoZI+rNAouAXB5HsMvI=
+			5Od6gurR+dfGgZGALaiGDyDiCyD55Ua9isCIqMHJORk=
 			</data>
 		</dict>
 		<key>Headers/StencilSwiftKit-umbrella.h</key>
@@ -37,22 +37,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			PCs2HsMjvPkTGq8QwRIWaKKo3zk=
+			nE7U1zzOhLI9IWYXR/OaqCY2rN4=
 			</data>
 			<key>hash2</key>
 			<data>
-			p9Iu6ti0IYPxZLVw/PJFShvE6/LrxgQmE5Z5anBVSw4=
+			+cZHWahayK8lK8115QmvklKSpstXdKdGdK+g74rx4Z4=
 			</data>
 		</dict>
 		<key>Modules/StencilSwiftKit.swiftmodule/x86_64.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			KZlootWrK2MZxB7wiaasRlFuPTk=
+			ao7AfEwqF/IPxAgokxPsJ/LkH3k=
 			</data>
 			<key>hash2</key>
 			<data>
-			9hxL6xthH7dE9qfnnySrt9PGQmDjF/vnmbP/DJTtt0I=
+			zrnXzyem9bSU7zYPPvRH2HU1roFCgIg8IJOWLqgrHDg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -70,11 +70,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QO0wVk57qhk5AjETEhRagw41RP4=
+			tPO0eh2BN7rgYmw/uO8Dp6gH36g=
 			</data>
 			<key>hash2</key>
 			<data>
-			U9og2hPV22Fwa7E2mu239UHn4lQz/XMeZ+QNaiMqWrM=
+			G2NUPZ8Jqfadb+KnsWfgGdiqKDf28xFxCWtue4Kjweo=
 			</data>
 		</dict>
 	</dict>

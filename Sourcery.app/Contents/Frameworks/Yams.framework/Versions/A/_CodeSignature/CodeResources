@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		sfm456lxCAJMmLQFzN+llKm8tDI=
+		NMs7L5V77K1acyTJvWxdEBSqXg4=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -26,11 +26,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			y9EX7M2EOSbUEAUNTLvYO1A5auc=
+			/hpmSM0epCuv4k+z92VB1TCZLxo=
 			</data>
 			<key>hash2</key>
 			<data>
-			o5+2FitTm+jFoQqLO/+C0IAwwjHz6JCHXXdZrat22FQ=
+			J4rWEyIntWwRZ/jtQP2tA85L/+x2D8DtRtha4ShWHxY=
 			</data>
 		</dict>
 		<key>Headers/Yams-umbrella.h</key>
@@ -81,22 +81,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			r2jjSBrcB++A0mkJfi4hfezJEqo=
+			l8VdPCdblcAXrUtEKOSNN9E0CJE=
 			</data>
 			<key>hash2</key>
 			<data>
-			0DxHsg9IylXdCij/MIEfBcn0poHTNER48+YVGWn2/VA=
+			IE2we5huTjGpRurK57ylEiw6rj9rzieOoW+7OGIW9ao=
 			</data>
 		</dict>
 		<key>Modules/Yams.swiftmodule/x86_64.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			FGmX8xXoRUuqcRazw0hkjq28z+8=
+			8zMJuV0K5OpVS3T/M6JMSFcixi8=
 			</data>
 			<key>hash2</key>
 			<data>
-			Jvt+w9Kq6p4R5DT4MqrVoIiqNiJWbJMhxj13rD89yNA=
+			jvyky/WYEMM+zD4HUBqYSNABlHTuv5w/g6BVj4SRaw4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -114,11 +114,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			sfm456lxCAJMmLQFzN+llKm8tDI=
+			NMs7L5V77K1acyTJvWxdEBSqXg4=
 			</data>
 			<key>hash2</key>
 			<data>
-			ZN0VhxXuTNl2sR8YILzEnvCiVyZzztYVpgT6L5baHuw=
+			3dy6FN29EMFeYRwxR/uXAlnZphZ59OhiNt4n0z8VogA=
 			</data>
 		</dict>
 	</dict>

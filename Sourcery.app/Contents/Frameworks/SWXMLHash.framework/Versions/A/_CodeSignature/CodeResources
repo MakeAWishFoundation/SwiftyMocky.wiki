@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		Pqg5s0RxDrIkqfGXRCrP5k23FFc=
+		c3t6b85Yco8Og/Qvf9viNqfK/XQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -15,11 +15,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			KujLLRPRLR9Iqi+Eo05NFUgym2Y=
+			MX5B2JFs4bGhec/Ih4xd2/Vvx2A=
 			</data>
 			<key>hash2</key>
 			<data>
-			XioPiIC0jCrWOAeS4d3AqY1v7t2dxDS2/Wubcf8OzsI=
+			EQn0BEkxS20DfyLomv5xe4Q6Hc+kQx6nnEcneTfp5z8=
 			</data>
 		</dict>
 		<key>Headers/SWXMLHash-umbrella.h</key>
@@ -37,22 +37,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aDywfeL7QDA0RHOsOBSnH0pCtQk=
+			5Z3MFM3N4ueruHZKtMRbpU1jzN4=
 			</data>
 			<key>hash2</key>
 			<data>
-			1OHeKe/6vPpvYNyFFOa7ZYS+zzKZmyOdI8vwwrpemK4=
+			MPn1UT8If6Cq/048DW3zIsobRLKNSBlKM6hP9lz0TmI=
 			</data>
 		</dict>
 		<key>Modules/SWXMLHash.swiftmodule/x86_64.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			XyFIJB7P/oukn53rb9VFrEAzq6E=
+			DvqZNG3Afq8HM5nL8+rBnvNu5g8=
 			</data>
 			<key>hash2</key>
 			<data>
-			hvO+TYxvqwkQjAX9MogvKRljri4/cXgiWDmjR26Y91M=
+			1R9v40ddI9Fdy4f5luLPn/Ke/278myeTpVP/zKZT6i4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -70,11 +70,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Pqg5s0RxDrIkqfGXRCrP5k23FFc=
+			c3t6b85Yco8Og/Qvf9viNqfK/XQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			yzf2RR7R20xyFHp5v9w+s7jmOw9UuFi5FvSMj/cEXk8=
+			+B1w3Shuy8LADVPufQN7anZTazz+TDXuFNi+yXvB5IA=
 			</data>
 		</dict>
 	</dict>
