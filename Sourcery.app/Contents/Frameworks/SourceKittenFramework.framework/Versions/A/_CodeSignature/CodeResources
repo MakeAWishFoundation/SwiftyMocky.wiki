@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		phzCmd4lbOHXN9O/UPzuOpqQUUc=
+		XAySdHcb4bw22UnAnT+ahJTOLq0=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -92,11 +92,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			9+ANZNPyLzJmSKKGmUvUXWiuAws=
+			fXH/jFL1fafrjpHvUpElLlzTbJ4=
 			</data>
 			<key>hash2</key>
 			<data>
-			xD0yCfD2Q6+qPEZD1TJJq5F3th+8QlNXoiD1eWb+rKM=
+			4AQ9Gb9X6PD6ONn0ceTszozWBiwFUPL0mObYtfgDhT4=
 			</data>
 		</dict>
 		<key>Headers/SourceKittenFramework-umbrella.h</key>
@@ -125,44 +125,44 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			2wiNTNuyH94T829XwrMv7mdiQUE=
+			UpOAJNYTVTP19LMAwwCTcAotHWE=
 			</data>
 			<key>hash2</key>
 			<data>
-			LVd9ntYc6ed5DiqLOjbYTUHEOHQQGmQwGK03dZD/UbM=
+			DdHbFlyt+m1zkkrCTsUePZQkMLFUVwxn3vJyxFFIcwM=
 			</data>
 		</dict>
 		<key>Modules/SourceKittenFramework.swiftmodule/x86_64.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			ZN3LYYJ/1rNLpeMDRPjVoxwOyIc=
+			bdwDuX7xZ+5PEeOW5pRgA+XUBN8=
 			</data>
 			<key>hash2</key>
 			<data>
-			aljGSAD+Vg2Dgmh0QuQBfKSh9YjHMaZSAoLoZU/hBrY=
+			Gys3FTCm88CXmvPCwnMje6SBl5lC1CA9JRQrc89R4rs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			rursCif3t+Fi26NxlypwUoE3gpw=
+			RAO5TtvkQXz1Be8WLf2j3wvjmZk=
 			</data>
 			<key>hash2</key>
 			<data>
-			QllCG5hMJOgUIIuXA/U3f6OwzHsCxJVVOyDbAeGTXyc=
+			1TD5OcDYaQBQKvwfnH4wIZqAGJVMZ7hz9U/CGmWc/78=
 			</data>
 		</dict>
 		<key>Resources/Info.plist</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			phzCmd4lbOHXN9O/UPzuOpqQUUc=
+			XAySdHcb4bw22UnAnT+ahJTOLq0=
 			</data>
 			<key>hash2</key>
 			<data>
-			t7ZE4kmjoRP0+mXuE9MIozEGm1aSQM1VVtt52e1AbOc=
+			slA5xYF83pG4jnw0xGNET/seaoXPxqeaPL/gwovg1gI=
 			</data>
 		</dict>
 	</dict>
